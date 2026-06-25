@@ -8,7 +8,7 @@ import SearchBar from '@/components/common/SearchBar';
 import StickyFilterBar from '@/components/common/StickyFilterBar';
 import CreatorCard from '@/components/common/CreatorCard';
 import {
-	CreatorGridSkeleton,
+	CreatorCardGridSkeleton,
 	CreatorHoldingsListSkeleton,
 	CreatorProfileHeaderSkeleton,
 } from '@/components/common/CreatorSkeleton';
@@ -859,7 +859,7 @@ function LandingPage() {
 							/>
 
 							{isLoading ? (
-								<CreatorGridSkeleton count={6} />
+								<CreatorCardGridSkeleton count={6} />
 							) : isFilterLoading ? (
 								<div className="space-y-4">
 									<div className="flex items-center justify-center gap-2 py-8">
